@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DefineConstants Condition="'$(GameBefore0114)' == 'true'">$(DefineConstants);GAME_BEFORE_0_114</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2;GodotSharp" HintPath="$(Sts2DataPath)/%(Identity).dll" Private="false" />
+  </ItemGroup>
+</Project>

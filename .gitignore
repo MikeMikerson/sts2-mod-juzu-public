@@ -1,0 +1,31 @@
+# Build and packaging outputs
+bin/
+obj/
+TestResults/
+dist/
+*.zip
+*.log
+*.binlog
+
+# Game files never belong in the repository
+*.dll
+*.pdb
+*.pck
+SlayTheSpire2.app/
+data_sts2_*/
+decompiled/
+decompiled-*/
+
+# Local editor, environment and OS files
+.env
+.env.*
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*~
+.DS_Store
+._*
+Thumbs.db

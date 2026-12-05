@@ -1,0 +1,12 @@
+{
+  "id": "JuzuTracker",
+  "name": "isJuzu",
+  "author": "Michael Farrelly",
+  "description": "Flashes Juzu Bracelet when it prevents a fight and shows the number of fights it has prevented on the relic.",
+  "version": "0.1.0",
+  "affects_gameplay": false,
+  "has_dll": true,
+  "has_pck": false,
+  "min_game_version": "0.111.1",
+  "dependencies": []
+}

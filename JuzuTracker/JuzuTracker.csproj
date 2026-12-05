@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <Sts2DataPath Condition="'$(Sts2DataPath)' == '' and $([MSBuild]::IsOSPlatform('OSX'))">$(HOME)/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents/Resources/data_sts2_macos_arm64</Sts2DataPath>
+    <Sts2DataPath Condition="'$(Sts2DataPath)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">$(MSBuildProgramFiles32)/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64</Sts2DataPath>
+    <Sts2DataPath Condition="'$(Sts2DataPath)' == '' and $([MSBuild]::IsOSPlatform('Linux'))">$(HOME)/.local/share/Steam/steamapps/common/Slay the Spire 2/data_sts2_linuxbsd_x86_64</Sts2DataPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2;0Harmony;GodotSharp" HintPath="$(Sts2DataPath)/%(Identity).dll" Private="false" />
+    <None Update="JuzuTracker.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
